@@ -64,7 +64,7 @@ python pokemon_ai_agent.py
 **Option 1: Interactive**
 - Open `http://localhost:8002/docs` in your browser
 - Click "Try it out" on `/conversation` endpoint
-- Type your message and send
+- Type your message and tread id, and send
 
 **Option 2: Command Line**
 ```powershell
@@ -116,7 +116,7 @@ curl http://localhost:8002/threads
 ```json
 {
   "response": "Charizard is a Fire/Flying type Pokemon...",
-  "thread_id": "uuid",
+  "thread_id": "optional-id",
   "message_count": 4
 }
 ```
